@@ -13,6 +13,13 @@ env/
 htmlcov/
 .pytest_cache/
 
+# Assessment reports (may contain sensitive metadata or secrets)
+/reports/
+/report*.json
+/*-report*.json
+/*_report*.json
+/*.report.json
+
 # Local test fixtures and generated files
 cli_fixtures/
 *.checkpoint.json
@@ -26,3 +33,9 @@ cli_fixtures/
 # OS files
 .DS_Store
 Thumbs.db
+# Local JWT test fixtures (never commit real tokens or secrets)
+/token.txt
+/test-secret.txt
+/empty-token.txt
+/large-test.txt
+/jwt_crack_v1.2.1_backup.py
